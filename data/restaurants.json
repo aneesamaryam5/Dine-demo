@@ -1,0 +1,508 @@
+[
+  {
+    "id": "1",
+    "slug": "golden-gate-grill",
+    "name": "Golden Gate Grill",
+    "tagline": "Where Every Bite Tells a Story",
+    "description": "A legendary dining destination perched above the bay, offering contemporary American cuisine with breathtaking views. We source ingredients from local farms and artisan producers to craft unforgettable dishes.",
+    "primaryColor": "#C9A84C",
+    "accentColor": "#1a1a2e",
+    "cuisine": "Contemporary American",
+    "location": "1 Ferry Building, San Francisco, CA 94111",
+    "phone": "+1 (415) 555-0182",
+    "email": "reservations@goldengategrill.com",
+    "rating": 4.9,
+    "reviewCount": 2847,
+    "logoText": "GGG",
+    "heroImage": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600&q=80",
+    "interiorImage": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80",
+    "openingHours": [
+      { "day": "Monday – Thursday", "hours": "11:30 AM – 10:00 PM" },
+      { "day": "Friday", "hours": "11:30 AM – 11:00 PM" },
+      { "day": "Saturday", "hours": "10:00 AM – 11:00 PM" },
+      { "day": "Sunday", "hours": "10:00 AM – 9:00 PM" }
+    ],
+    "features": ["Bay Views", "Private Dining", "Full Bar", "Valet Parking", "Live Jazz Fridays"],
+    "specials": [
+      {
+        "id": "sp1",
+        "name": "Pan-Seared Halibut",
+        "description": "Wild Pacific halibut with lemon butter, capers, and micro herbs",
+        "price": 42,
+        "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=600&q=80",
+        "tags": ["Today's Special", "Chef's Pick"]
+      },
+      {
+        "id": "sp2",
+        "name": "Wagyu Beef Tenderloin",
+        "description": "Grade A5 Wagyu with truffle jus, roasted bone marrow, and seasonal vegetables",
+        "price": 89,
+        "image": "https://images.unsplash.com/photo-1558030006-450675393462?w=600&q=80",
+        "tags": ["Weekend Special"]
+      },
+      {
+        "id": "sp3",
+        "name": "Lobster Bisque",
+        "description": "Velvety Maine lobster bisque with brandy cream and chive oil",
+        "price": 24,
+        "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=600&q=80",
+        "tags": ["Seasonal"]
+      }
+    ],
+    "menu": [
+      {
+        "id": "starters",
+        "name": "Starters",
+        "icon": "🥗",
+        "items": [
+          {
+            "id": "s1",
+            "name": "Tuna Tartare",
+            "description": "Sushi-grade yellowfin tuna with avocado, sesame oil, and crispy wonton chips",
+            "price": 22,
+            "image": "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=400&q=80",
+            "tags": ["Gluten-Free", "Popular"],
+            "popular": true
+          },
+          {
+            "id": "s2",
+            "name": "Oysters on the Half Shell",
+            "description": "Half dozen Pacific oysters with mignonette and house cocktail sauce",
+            "price": 28,
+            "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80",
+            "tags": ["Gluten-Free"]
+          },
+          {
+            "id": "s3",
+            "name": "Burrata Salad",
+            "description": "Fresh burrata with heirloom tomatoes, basil oil, and sea salt flakes",
+            "price": 18,
+            "image": "https://images.unsplash.com/photo-1572453800999-e8d2d1589b7c?w=400&q=80",
+            "tags": ["Vegetarian"]
+          },
+          {
+            "id": "s4",
+            "name": "Crispy Calamari",
+            "description": "Golden fried calamari with lemon aioli and spicy marinara",
+            "price": 19,
+            "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&q=80",
+            "popular": true
+          }
+        ]
+      },
+      {
+        "id": "mains",
+        "name": "Main Course",
+        "icon": "🍽️",
+        "items": [
+          {
+            "id": "m1",
+            "name": "Prime Ribeye Steak",
+            "description": "16oz USDA Prime ribeye, dry-aged 28 days, with truffle butter and fries",
+            "price": 68,
+            "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=400&q=80",
+            "tags": ["Gluten-Free"],
+            "popular": true
+          },
+          {
+            "id": "m2",
+            "name": "Butter Poached Salmon",
+            "description": "Scottish salmon with champagne beurre blanc, asparagus, and fingerling potatoes",
+            "price": 44,
+            "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400&q=80",
+            "tags": ["Gluten-Free"]
+          },
+          {
+            "id": "m3",
+            "name": "Duck Confit",
+            "description": "Slow-cooked duck leg with cherry gastrique, lentils du Puy, and watercress",
+            "price": 46,
+            "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80"
+          },
+          {
+            "id": "m4",
+            "name": "Truffle Pasta",
+            "description": "House-made pappardelle with black truffle, parmesan foam, and wild mushrooms",
+            "price": 36,
+            "image": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&q=80",
+            "tags": ["Vegetarian"],
+            "popular": true
+          }
+        ]
+      },
+      {
+        "id": "desserts",
+        "name": "Desserts",
+        "icon": "🍮",
+        "items": [
+          {
+            "id": "d1",
+            "name": "Valrhona Chocolate Soufflé",
+            "description": "Warm dark chocolate soufflé with vanilla crème anglaise",
+            "price": 16,
+            "image": "https://images.unsplash.com/photo-1541783245831-57d6fb0926d3?w=400&q=80",
+            "popular": true
+          },
+          {
+            "id": "d2",
+            "name": "Crème Brûlée",
+            "description": "Classic vanilla bean custard with caramelized sugar crust and seasonal berries",
+            "price": 14,
+            "image": "https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=400&q=80",
+            "tags": ["Gluten-Free"]
+          },
+          {
+            "id": "d3",
+            "name": "Lemon Tart",
+            "description": "Meyer lemon curd in a buttery shell with Italian meringue and raspberry coulis",
+            "price": 13,
+            "image": "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?w=400&q=80"
+          }
+        ]
+      },
+      {
+        "id": "drinks",
+        "name": "Cocktails",
+        "icon": "🍸",
+        "items": [
+          {
+            "id": "dr1",
+            "name": "Bay Breeze Martini",
+            "description": "House vodka, blue curaçao, lychee, and a splash of champagne",
+            "price": 18,
+            "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=400&q=80",
+            "popular": true
+          },
+          {
+            "id": "dr2",
+            "name": "Golden Negroni",
+            "description": "Aged gin, Campari, sweet vermouth, and gold shimmer dust",
+            "price": 20,
+            "image": "https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=400&q=80"
+          },
+          {
+            "id": "dr3",
+            "name": "Smoked Old Fashioned",
+            "description": "Buffalo Trace bourbon, angostura bitters, orange peel, tableside smoke",
+            "price": 22,
+            "image": "https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=400&q=80",
+            "tags": ["Signature"]
+          }
+        ]
+      }
+    ],
+    "deals": [
+      {
+        "id": "dl1",
+        "title": "Date Night Special",
+        "description": "Two-course dinner for two with a bottle of house wine",
+        "discount": "25% OFF",
+        "promoCode": "DATENIGHT25",
+        "validUntil": "2025-12-31",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80",
+        "badge": "Most Popular"
+      },
+      {
+        "id": "dl2",
+        "title": "Sunday Brunch",
+        "description": "Bottomless brunch with free-flowing mimosas every Sunday",
+        "discount": "FREE MIMOSAS",
+        "promoCode": "SUNNYDAY",
+        "validUntil": "2025-12-31",
+        "image": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=600&q=80",
+        "badge": "Weekend Only"
+      },
+      {
+        "id": "dl3",
+        "title": "Happy Hour",
+        "description": "All cocktails and appetizers half price, Mon-Fri 4-6PM",
+        "discount": "50% OFF",
+        "promoCode": "HAPPY50",
+        "validUntil": "2025-12-31",
+        "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=600&q=80",
+        "badge": "Daily"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "f1",
+        "question": "Do you accept walk-ins or is reservation required?",
+        "answer": "We strongly recommend reservations, especially for weekends and special occasions. We do keep a limited number of bar seats available for walk-ins on a first-come, first-served basis."
+      },
+      {
+        "id": "f2",
+        "question": "Is there a dress code?",
+        "answer": "We maintain smart casual dress code. We ask guests to avoid athletic wear, flip-flops, and beach attire. Business casual or above is appreciated for our fine dining atmosphere."
+      },
+      {
+        "id": "f3",
+        "question": "Do you accommodate dietary restrictions?",
+        "answer": "Absolutely. Our kitchen can accommodate most dietary needs including vegan, vegetarian, gluten-free, and allergy-specific requests. Please inform us when making your reservation."
+      },
+      {
+        "id": "f4",
+        "question": "Is parking available?",
+        "answer": "Yes, we offer complimentary valet parking for all dinner guests. Self-parking is also available in the Ferry Building garage adjacent to the restaurant."
+      },
+      {
+        "id": "f5",
+        "question": "Can you host private events?",
+        "answer": "We have a stunning private dining room that accommodates up to 40 guests, perfect for corporate dinners, birthdays, anniversaries, and celebrations. Contact our events team for details."
+      }
+    ],
+    "socialLinks": {
+      "instagram": "https://instagram.com",
+      "facebook": "https://facebook.com",
+      "twitter": "https://twitter.com"
+    }
+  },
+  {
+    "id": "2",
+    "slug": "spice-route-dubai",
+    "name": "Spice Route Dubai",
+    "tagline": "A Journey Through the Flavours of the Orient",
+    "description": "Nestled in the heart of Downtown Dubai, Spice Route is an immersive journey through the aromatic kitchens of the Middle East, India, and Southeast Asia. An experience that transcends dining.",
+    "primaryColor": "#C0392B",
+    "accentColor": "#1C1208",
+    "cuisine": "Pan-Asian & Middle Eastern",
+    "location": "Burj Khalifa District, Downtown Dubai, UAE",
+    "phone": "+971 4 555 0247",
+    "email": "dine@spiceroutedubai.com",
+    "rating": 4.8,
+    "reviewCount": 3612,
+    "logoText": "SR",
+    "heroImage": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1600&q=80",
+    "interiorImage": "https://images.unsplash.com/photo-1590846406792-0adc7f938f1d?w=800&q=80",
+    "openingHours": [
+      { "day": "Saturday – Wednesday", "hours": "12:00 PM – 11:30 PM" },
+      { "day": "Thursday", "hours": "12:00 PM – 12:00 AM" },
+      { "day": "Friday", "hours": "1:00 PM – 12:00 AM" }
+    ],
+    "features": ["Burj View Terrace", "Shisha Lounge", "Live Oud Music", "Private Majlis", "Halal Certified"],
+    "specials": [
+      {
+        "id": "sp1",
+        "name": "Saffron Chicken Biryani",
+        "description": "Slow-cooked royal biryani with Kesar saffron, dum-style, served with raita and mirchi ka salan",
+        "price": 145,
+        "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600&q=80",
+        "tags": ["Chef's Special", "Signature"]
+      },
+      {
+        "id": "sp2",
+        "name": "Mezze Royale Platter",
+        "description": "A lavish spread of hummus, moutabal, tabouleh, falafel, and warm pita for two",
+        "price": 95,
+        "image": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600&q=80",
+        "tags": ["Sharing", "Popular"]
+      },
+      {
+        "id": "sp3",
+        "name": "Tandoori Lamb Chops",
+        "description": "Frenched rack marinated overnight in Kashmiri spices, served with mint chutney",
+        "price": 185,
+        "image": "https://images.unsplash.com/photo-1574484284002-952d92456975?w=600&q=80",
+        "tags": ["Trending"]
+      }
+    ],
+    "menu": [
+      {
+        "id": "mezze",
+        "name": "Mezze & Starters",
+        "icon": "🫙",
+        "items": [
+          {
+            "id": "mz1",
+            "name": "Classic Hummus",
+            "description": "Silky smooth chickpea hummus with extra virgin olive oil, paprika, and warm pita",
+            "price": 35,
+            "image": "https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=400&q=80",
+            "tags": ["Vegan", "Popular"],
+            "popular": true
+          },
+          {
+            "id": "mz2",
+            "name": "Samosas (4 pcs)",
+            "description": "Crispy pastry filled with spiced potatoes and peas, with tamarind and mint chutneys",
+            "price": 42,
+            "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400&q=80",
+            "tags": ["Vegetarian"]
+          },
+          {
+            "id": "mz3",
+            "name": "Spiced Lamb Kebabs",
+            "description": "Minced lamb seekh kebabs with aromatic spices, grilled over charcoal",
+            "price": 68,
+            "image": "https://images.unsplash.com/photo-1529563021893-cc83c992d75d?w=400&q=80",
+            "popular": true
+          },
+          {
+            "id": "mz4",
+            "name": "Prawn Malai",
+            "description": "Tiger prawns in coconut milk, cardamom, and saffron cream",
+            "price": 75,
+            "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400&q=80",
+            "tags": ["Gluten-Free"]
+          }
+        ]
+      },
+      {
+        "id": "mains-sr",
+        "name": "Main Course",
+        "icon": "🍛",
+        "items": [
+          {
+            "id": "sr_m1",
+            "name": "Rogan Josh",
+            "description": "Slow-braised Kashmiri lamb in aromatic red gravy with whole spices",
+            "price": 115,
+            "image": "https://images.unsplash.com/photo-1574653853027-5382a3d23a15?w=400&q=80",
+            "tags": ["Gluten-Free"],
+            "popular": true
+          },
+          {
+            "id": "sr_m2",
+            "name": "Butter Chicken",
+            "description": "Tender tandoor-roasted chicken in a velvety tomato and cream sauce",
+            "price": 105,
+            "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=400&q=80",
+            "popular": true
+          },
+          {
+            "id": "sr_m3",
+            "name": "Grilled Hammour",
+            "description": "Whole Gulf hammour marinated in chermoula, grilled and served with saffron rice",
+            "price": 160,
+            "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&q=80",
+            "tags": ["Gluten-Free"]
+          },
+          {
+            "id": "sr_m4",
+            "name": "Paneer Makhani",
+            "description": "Handmade cottage cheese cubes in a rich, smoky tomato-butter gravy",
+            "price": 85,
+            "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=400&q=80",
+            "tags": ["Vegetarian"]
+          }
+        ]
+      },
+      {
+        "id": "breads",
+        "name": "Breads & Rice",
+        "icon": "🫓",
+        "items": [
+          {
+            "id": "br1",
+            "name": "Tandoori Naan",
+            "description": "Leavened bread baked in clay tandoor, plain, garlic, or cheese",
+            "price": 18,
+            "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400&q=80",
+            "tags": ["Vegetarian"]
+          },
+          {
+            "id": "br2",
+            "name": "Saffron Basmati Rice",
+            "description": "Aged basmati infused with precious Kashmiri saffron and rose water",
+            "price": 25,
+            "image": "https://images.unsplash.com/photo-1516714435131-44d6b64dc6a2?w=400&q=80",
+            "tags": ["Vegan", "Gluten-Free"],
+            "popular": true
+          }
+        ]
+      },
+      {
+        "id": "sweets",
+        "name": "Eastern Sweets",
+        "icon": "🍯",
+        "items": [
+          {
+            "id": "sw1",
+            "name": "Kunafa",
+            "description": "Classic Palestinian cheese pastry drenched in rose-water sugar syrup",
+            "price": 45,
+            "image": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&q=80",
+            "popular": true
+          },
+          {
+            "id": "sw2",
+            "name": "Gulab Jamun",
+            "description": "Soft milk-solid dumplings soaked in cardamom-rose syrup, served warm",
+            "price": 35,
+            "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=400&q=80"
+          },
+          {
+            "id": "sw3",
+            "name": "Mango Kulfi",
+            "description": "Alphonso mango frozen dessert with pistachio and saffron",
+            "price": 38,
+            "image": "https://images.unsplash.com/photo-1564671165093-20688ff1fffa?w=400&q=80",
+            "tags": ["Gluten-Free"]
+          }
+        ]
+      }
+    ],
+    "deals": [
+      {
+        "id": "sr_dl1",
+        "title": "Friday Family Feast",
+        "description": "Complete feast for 4: biryani, 4 mains, 6 breads, 4 desserts",
+        "discount": "30% OFF",
+        "promoCode": "FEAST30",
+        "validUntil": "2025-12-31",
+        "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80",
+        "badge": "Family Deal"
+      },
+      {
+        "id": "sr_dl2",
+        "title": "Business Lunch",
+        "description": "Express 3-course set menu with soft drinks – perfect for business dining",
+        "discount": "AED 120 SET MENU",
+        "promoCode": "BIZLUNCH",
+        "validUntil": "2025-12-31",
+        "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&q=80",
+        "badge": "Weekdays Only"
+      },
+      {
+        "id": "sr_dl3",
+        "title": "Ramadan Iftar Special",
+        "description": "Traditional iftar spread for two with unlimited Qamar el-Din juice",
+        "discount": "20% OFF",
+        "promoCode": "IFTAR20",
+        "validUntil": "2025-12-31",
+        "image": "https://images.unsplash.com/photo-1590846406792-0adc7f938f1d?w=600&q=80",
+        "badge": "Limited Time"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "sr_f1",
+        "question": "Is the restaurant Halal certified?",
+        "answer": "Yes, Spice Route Dubai is fully Halal certified. All our meat is sourced from ESMA-certified Halal suppliers and our kitchen operates under strict Halal guidelines."
+      },
+      {
+        "id": "sr_f2",
+        "question": "Do you have a dedicated vegan/vegetarian menu?",
+        "answer": "Yes! We have an extensive vegetarian and vegan menu drawing from Indian, Lebanese, and Southeast Asian traditions. Our kitchen can also adapt many dishes to be fully plant-based on request."
+      },
+      {
+        "id": "sr_f3",
+        "question": "Is valet parking available?",
+        "answer": "Complimentary valet parking is available during dinner hours (6PM–12AM). During lunch, paid parking is available in the Dubai Mall and adjacent Emaar Boulevards."
+      },
+      {
+        "id": "sr_f4",
+        "question": "Can I book the Majlis for a private event?",
+        "answer": "Our beautifully decorated private Majlis seats up to 30 guests and is perfect for corporate gatherings, birthdays, and family celebrations. Contact our events coordinator for pricing and availability."
+      },
+      {
+        "id": "sr_f5",
+        "question": "Do you offer shisha on the terrace?",
+        "answer": "Yes, our outdoor terrace features a dedicated shisha lounge with premium flavours available Thursday through Saturday evenings, weather permitting."
+      }
+    ],
+    "socialLinks": {
+      "instagram": "https://instagram.com",
+      "facebook": "https://facebook.com"
+    }
+  }
+]
